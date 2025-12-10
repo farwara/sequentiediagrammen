@@ -11,9 +11,9 @@ De sequentiediagram is een belangrijke tool om te laten zien hoe de data door jo
 Daarnaast is het ook een goede tool om te laten zien dat jij begrijpt hoe de data door jouw applicatie stroomt.
 
 Je gaat een sequentiediagram maken van de volgende functionaliteiten:
-- Alle Genres ophalen.
-- Een nieuwe Stock van een specifiek Album maken.
-- Alle Artists van een specifiek Album ophalen.
+1. Alle Genres ophalen.
+2. Een nieuwe Stock van een specifiek Album maken.
+3. Alle Artists van een specifiek Album ophalen.
 
 # Randvoorwaarden
 
